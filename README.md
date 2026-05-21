@@ -19,4 +19,4 @@ TypeScript · Next.js · React · Node.js · Prisma · Postgres · AI SDK · Tai
 
 ## Reach me
 
-[keino.dev](https://keino.dev) · keino@keino.dev · [LinkedIn](https://linkedin.com/in/keinochichester)
+[keino.dev](https://keino.dev) · keino@keino.dev · [LinkedIn](https://linkedin.com/in/keinoc)
